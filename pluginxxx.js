@@ -435,7 +435,7 @@ var css = '<style>\
         // =========================================================================
         vtrahe: {
             title: 'Vtrahe',
-            domain: 'https://xom.vtrahe.work',
+            domain: 'https://m.vtrahe.io',
             
             getHomeUrl: function() { return this.domain + '/'; },
             
@@ -1496,7 +1496,7 @@ is_studios: isStudios,
                 }
             },
 
-            // Блок Lenkino
+           /* // Блок Lenkino
             lenkino: {
                 title: 'Lenkino',
                 domain: 'https://wes.lenkino.adult', // Залишаємо базовий домен
@@ -1656,9 +1656,9 @@ is_studios: isStudios,
                     menu.push({ title: 'Схожі відео', action: 'sim', url: element.url });
                     return menu;
                 }
-            },
+            }, */
 
-            // =========================================================================
+            /*// =========================================================================
             // Porn36
             // =========================================================================
             porn36: {
@@ -1811,9 +1811,9 @@ is_studios: isStudios,
                     menu.push({ title: 'Схожі відео', action: 'sim', url: element.url });
                     return menu;
                 }
-            },
+            },*/
 
-            // =========================================================================
+           /* // =========================================================================
             // АДАПТЕР: PORNHUB
             // =========================================================================
             pornhub: {
@@ -2040,10 +2040,10 @@ time: timeText, url: href, picture: posterUrl, img: posterUrl });
                     menu.push({ title: '🔥 Схожі відео', action: 'sim', url: element.url });
                     return menu;
                 }
-            },
+            },*/
 
 
-            // =========================================================================
+           /* // =========================================================================
             // АДАПТЕР: PORNDISH
             // =========================================================================
             porndish: {
@@ -2128,7 +2128,7 @@ time: timeText, url: href, picture: posterUrl, img: posterUrl });
                 getMenu: function(doc, htmlText, element) {
                     return [ { title: 'Схожі відео', action: 'sim', url: element.url } ];
                 }
-            },
+            },*/
 
 
             // Блок YouPerv
@@ -2214,7 +2214,7 @@ time: time, url: vUrl, picture: img, img: img });
                 }
             },
 
-            // Блок Pornmz
+            // Блок Pornmz //////
             pornmz: {
                 title: 'Pornmz',
                 domain: 'https://pornmz.net',
